@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
