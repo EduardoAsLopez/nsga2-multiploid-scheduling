@@ -1,0 +1,3 @@
+Scenario 2
+Makespan final (mean±std): 27.9833 ± 1.5931
+Energía final (mean±std): 679.7890 ± 104.7926
